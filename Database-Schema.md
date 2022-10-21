@@ -14,7 +14,7 @@
 * has many reservations
 * has many "trips" -> listings through reservations 
 
-## `listing`
+## `listings`
 | column name  | data type | details       |
 | ------------ | --------- | ------------- |
 |`id`          | integer   | not null, primary key |
@@ -22,7 +22,7 @@
 * has many reviews
 * has many reservations
 
-## Review
+## `reviews`
 | column name  | data type | details       |
 | ------------ | --------- | ------------- |
 |`id`          | integer   | not null, primary key |
