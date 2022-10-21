@@ -1,4 +1,6 @@
-Welcome to the FullStack-Project wiki!
+Welcome to my FullStack Project wiki!
+
+Check out the website here: [Breezebnb](link)
 
 ## BreezeBnB Design Documents
 + [Feature List](Feature-List)
