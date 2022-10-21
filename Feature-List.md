@@ -4,12 +4,12 @@ Breezebnb, an Airbnb clone,
 
 ### 2. New account creation, login, and guest/demo log in
 
-### 3. something
+### 3. Listings view with Google Maps
 
-### 4. something
+### 4. Listing Page
 
-### 5. something
+### 5. Reviews
 
-### 6. something
+### 6. Personal Information Page
 
 ### 7. Production README 
