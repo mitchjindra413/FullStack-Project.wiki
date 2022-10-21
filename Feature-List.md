@@ -1,4 +1,4 @@
-Breezebnb, an Airbnb clone, 
+Breezebnb, an Airbnb clone, allows searching and viewing of house listings. Users can interact further by making reservations and writing reviews.
 
 ### 1. Hosting on Heroku
 
