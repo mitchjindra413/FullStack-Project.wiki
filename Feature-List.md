@@ -9,7 +9,7 @@ Breezebnb, an Airbnb clone, allows searching and viewing of house listings. User
 
 ### 3. Listings View with Google Maps
 * Users can view listings on the homepage and switch to map view
-* Users can narrow their search to a specific city/region using the search bar
+* Users can narrow their search to a specific city/region using the search bar or with filter
 * Users can interact with the map
 
 ### 4. Listing Page
