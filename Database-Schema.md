@@ -66,6 +66,7 @@
 |`id`          | bigint    | not null, primary key |
 |`user_id`     | bigint    | not null, foreign key | 
 |`listing_id`  | bigint    | not null, foreign key |
+|`num_guests`  | int       | not null |
 |`start_date`  | date      | not null |
 |`end_date`    | date      | not null |
 
