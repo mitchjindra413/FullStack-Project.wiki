@@ -19,17 +19,20 @@
 | ------------ | --------- | ------------- |
 |`id`          | bigint    | not null, primary key |
 |`owner_id`    | bigint    | not null, foreign key |
-|`address`     | string    | not null, unique |
-|`class`       | string    | not null |
+|`street_address`| string  | not null, unique |
+|`city`        | string    | not null |
+|`zip_code     | string    | not null |
+|`state`       | string    | not null |
+|`country`     | string    | not null |
+|`unique_type` | string    | not null |
+|`property_type`| string   | not null |
 |`max_guests`  | integer   | not null |
 |`night_price` | integer   | not null |
 |`cleaning_fee`| integer   | not null |
-|`service_fee` | integer   | not null |
-|`description` | text      |  |
-|`num_bedrooms`| integer   |  |
-|`num_beds`    | integer   |  |
-|`num_baths`   | integer   |  |
-
+|`description` | text      | not null |
+|`num_bedrooms`| integer   | not null |
+|`num_beds`    | integer   | not null |
+|`num_baths`   | integer   | not null |
 
 * owner_id -> user table: id
 * has one :owner
