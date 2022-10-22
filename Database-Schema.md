@@ -21,7 +21,7 @@
 |`owner_id`    | bigint    | not null, foreign key |
 |`street_address`| string  | not null, unique |
 |`city`        | string    | not null |
-|`zip_code     | string    | not null |
+|`zip_code`    | string    | not null |
 |`state`       | string    | not null |
 |`country`     | string    | not null |
 |`unique_type` | string    | not null |
