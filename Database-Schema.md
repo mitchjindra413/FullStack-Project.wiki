@@ -1,35 +1,71 @@
 ## `users`
 | column name  | data type | details       |
 | ------------ | --------- | ------------- |
-| `id`         | integer   | not null, primary key |
+| `id`         | bigint   | not null, primary key |
 | `first_name` | string    | not null |
 | `last_name`  | string    | not null |
 | `email`      | string    | not null, indexed, unique |
 |`password_digest`| string | not null |
 |`session_token`| string   | not null, indexed, unique |
-|`bio`         | text      |          |
+|`bio`         | text      |          | 
 
 * indexed on email, unique: true
-* has many reviews
-* has many reservations
-* has many "trips" -> listings through reservations 
+* has many :reviews
+* has many :reservations
+* has many :trips -> listings through reservations 
 
 ## `listings`
 | column name  | data type | details       |
 | ------------ | --------- | ------------- |
-|`id`          | integer   | not null, primary key |
+|`id`          | bigint    | not null, primary key |
+|`owner_id`    | bigint    | not null, foreign key |
+|`max_guests`  | integer   | not null |
+|`night_price` | integer   | not null |
+|`cleaning_fee`| integer   | not null |
+|`service_fee` | integer   | not null |
+|`description` | text      |  |
+|`num_bedrooms`| integer   |  |
+|`num_beds`    | integer   |  |
+|`num_baths`   | integer   |  |
+|`address`     | string    | not null, unique |
 
-* has many reviews
-* has many reservations
+* owner_id -> user table: id
+* has one :owner
+* has many :reviews
+* has many :reservations
+* has many :guests -> users through reservations
 
 ## `reviews`
 | column name  | data type | details       |
 | ------------ | --------- | ------------- |
-|`id`          | integer   | not null, primary key |
-|`user_id`     | integer   | not null |
-|`listing_id`  | integer   | not null |
-|'review_desc' | text      | not null |
+|`id`          | bigint    | not null, primary key |
+|`user_id`     | bigint    | not null, foreign key |
+|`listing_id`  | bigint    | not null, foreign key |
+|`description` | text      | not null |
+|`cleanliness` | int       | not null |
+|`accuracy`    | int       | not null |
+|`location`    | int       | not null |
+|`value`       | int       | not null |
+|`communication`| int      | not null |
+|`check_in`    | int       | not null |
+|`timestamp`   | timestamp | not null |
 
+* user_id -> user table: id
+* listing_id -> listing table: id
+* check_in, communication, value, location, accuracy, cleanliness between 0-5
+* belongs to :user
+* belongs to :listing
 
-* belongs to user
-* belongs to listing
+## `reservations`
+| column name  | data type | details       |
+| ------------ | --------- | ------------- |
+|`id`          | bigint    | not null, primary key |
+|`user_id`     | bigint    | not null, foreign key | 
+|`listing_id`  | bigint    | not null, foreign key |
+|`start_date`  | date      | not null |
+|`end_date`    | date      | not null |
+
+* index on [:id, :start_date] unique true
+* index on [:id, :end_date] unique true
+* belongs to :user
+* belongs to :listing
