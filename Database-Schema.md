@@ -19,6 +19,8 @@
 | ------------ | --------- | ------------- |
 |`id`          | bigint    | not null, primary key |
 |`owner_id`    | bigint    | not null, foreign key |
+|`address`     | string    | not null, unique |
+|`class`       | string    | not null |
 |`max_guests`  | integer   | not null |
 |`night_price` | integer   | not null |
 |`cleaning_fee`| integer   | not null |
@@ -27,7 +29,7 @@
 |`num_bedrooms`| integer   |  |
 |`num_beds`    | integer   |  |
 |`num_baths`   | integer   |  |
-|`address`     | string    | not null, unique |
+
 
 * owner_id -> user table: id
 * has one :owner
@@ -48,7 +50,6 @@
 |`value`       | int       | not null |
 |`communication`| int      | not null |
 |`check_in`    | int       | not null |
-|`timestamp`   | timestamp | not null |
 
 * user_id -> user table: id
 * listing_id -> listing table: id
