@@ -55,6 +55,8 @@
             email: 'billnye@mail.com',
             bio: 'Bill! Bill! Bill! Bill!'
         }
-    }
+    },
+    
+    session_token: { session_token: 'adfjakdjhfka20348' }
 }  
 ``` 
