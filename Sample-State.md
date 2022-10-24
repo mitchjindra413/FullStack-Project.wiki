@@ -1,4 +1,5 @@
-`{
+`
+{
     listings: {
         1: {
             id: 1,
@@ -33,7 +34,7 @@
             communication: 5,
             check_in: 5
         }
-    }
+    },
 
     reservations_listing: {
         50: {
@@ -44,7 +45,7 @@
             start_date: '2022-12-12',
             end_date: '2022-12-19'
         }
-    }
+    },
 
     curr_user: {
         2: {
@@ -55,4 +56,5 @@
             bio: 'Bill! Bill! Bill! Bill!'
         }
     }
-}`
+} 
+`
