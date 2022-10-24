@@ -21,7 +21,7 @@
         }      
     },
 
-    reviews_listing: {
+    reviewsListing: {
         10: {
             id: 10,
             user_id: 1,
@@ -36,7 +36,7 @@
         }
     },
 
-    reservations_listing: {
+    reservationsListing: {
         50: {
             id: 50,
             user_id: 1,
@@ -47,7 +47,7 @@
         }
     },
 
-    curr_user: {
+    currUser: {
         2: {
             id: 2,
             first_name: 'Bill',
@@ -57,6 +57,6 @@
         }
     },
     
-    session_token: { session_token: 'adfjakdjhfka20348' }
+    sessionToken: { session_token: 'adfjakdjhfka20348' }
 }  
 ``` 
