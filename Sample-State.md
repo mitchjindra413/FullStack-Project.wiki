@@ -1,5 +1,5 @@
-`
-{
+`  
+{  
     listings: {
         1: {
             id: 1,
@@ -56,5 +56,5 @@
             bio: 'Bill! Bill! Bill! Bill!'
         }
     }
-} 
+}  
 `
