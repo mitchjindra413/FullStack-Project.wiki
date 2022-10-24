@@ -1,6 +1,6 @@
 Breezebnb, an Airbnb clone, allows searching and viewing of house listings. Users can interact further by making reservations and writing reviews.
 
-### 1. Hosting on Heroku (2 Days)
+### 1. Hosting on Heroku (0.5 Days)
 
 ### 2. New account creation, login, and guest/demo log in (2 Days)
 * Users can sign up, sign in, log out
