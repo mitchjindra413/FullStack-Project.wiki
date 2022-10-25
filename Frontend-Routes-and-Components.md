@@ -16,8 +16,8 @@
 * `/reviews/new`
    * ReviewForm
 
+* `/reviews/:reviewId/edit`
+   * ReviewEditForm
+
 * `/reservations/edit`
    * ReservationForm
-
-* /reviews/:reviewId/edit
-   * ReviewEditForm
