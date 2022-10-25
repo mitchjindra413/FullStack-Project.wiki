@@ -1,20 +1,20 @@
 * /
-> * homepage
+   + homepage
 
 * /login
-> * SessionForm
+   * SessionForm
 
 * /signup
-> * SessionForm
+   * SessionForm
 
 * /"location"
-> * feed of listings at location
+   * feed of listings at location
 
 * /account
-> * UserShow
+   * UserShow
 
 * /reviews/new
-> * ReviewForm
+   * ReviewForm
 
 * /reviews/:reviewId/edit
-> * ReviewEditForm
+   * ReviewEditForm
