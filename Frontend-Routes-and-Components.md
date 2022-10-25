@@ -1,20 +1,23 @@
-* /
+* `/`
    + homepage
 
-* /login
+* `/login`
    * SessionForm
 
-* /signup
+* `/signup`
    * SessionForm
 
-* /"location"
+* `/location`
    * feed of listings at location
 
-* /account
+* `/account`
    * UserShow
 
-* /reviews/new
+* `/reviews/new`
    * ReviewForm
+
+* `/reservations/edit`
+   * ReservationForm
 
 * /reviews/:reviewId/edit
    * ReviewEditForm
