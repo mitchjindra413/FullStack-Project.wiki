@@ -2,7 +2,7 @@
 * `GET /` - `StaticPagesController#FrontendIndex`
 
 ## users
-* `GET /api/users` - return information about user
+* `GET /api/users/:id` - return information about user
 * `POST /api/users` - sign up
 * `PUT /api/users/:id` - edit user information
 * `DELETE /api/users/:id` - destroy user (if current user id = id)
