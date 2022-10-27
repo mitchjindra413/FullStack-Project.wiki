@@ -11,6 +11,7 @@
 |`bio`         | text      |          | 
 
 * indexed on email, unique: true
+* birthdate custom val 18+ years
 * has many :reviews
 * has many :reservations
 * has many :trips -> listings through reservations 
